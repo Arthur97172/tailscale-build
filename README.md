@@ -34,20 +34,14 @@
 | 架构 | 包名 |
 |-------------|---------|
 | aarch64 | tailscale_*_linux-aarch64.tar.gz |
-| armv5l | tailscale_*_linux-armv5l.tar.gz |
-| armv6l | tailscale_*_linux-armv6l.tar.gz |
 | armv7l | tailscale_*_linux-armv7l.tar.gz |
-| i686 | tailscale_*_linux-i686.tar.gz |
 | loongarch64 | tailscale_*_linux-loongarch64.tar.gz |
 | mips-hardfloat | tailscale_*_linux-mips-hardfloat.tar.gz |
 | mips-softfloat | tailscale_*_linux-mips-softfloat.tar.gz |
-| mips64-hardfloat | tailscale_*_linux-mips64-hardfloat.tar.gz |
-| mips64-softfloat | tailscale_*_linux-mips64-softfloat.tar.gz |
 | mips64el-hardfloat | tailscale_*_linux-mips64el-hardfloat.tar.gz |
 | mips64el-softfloat | tailscale_*_linux-mips64el-softfloat.tar.gz |
 | mipsel-hardfloat | tailscale_*_linux-mipsel-hardfloat.tar.gz |
 | mipsel-softfloat | tailscale_*_linux-mipsel-softfloat.tar.gz |
-| powerpc64le | tailscale_*_linux-powerpc64le.tar.gz |
 | riscv64 | tailscale_*_linux-riscv64.tar.gz |
 | x86_64 | tailscale_*_linux-x86_64.tar.gz |
 
