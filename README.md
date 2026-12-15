@@ -5,6 +5,7 @@
 ## 中文说明
 
 本项目三天自动检查 Tailscale 官方是否发布新版本。
+> 官方核心项目地址：<https://github.com/tailscale/tailscale>。
 
 当检测到新版本时，将自动：
 

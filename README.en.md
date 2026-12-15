@@ -3,6 +3,7 @@
 # Tailscale OpenWrt Core Builder
 
 This repository automatically checks for new official Tailscale releases every three days.
+> Official core project: <https://github.com/tailscale/tailscale>.
 
 When a new version is detected, the workflow will automatically:
 
