@@ -103,8 +103,6 @@ jobs:
           - { goos: linux, goarch: mips64, gomips: hardfloat, arch_name: mips64-hardfloat }
           - { goos: linux, goarch: mips64le, gomips: softfloat, arch_name: mips64el-softfloat }
           - { goos: linux, goarch: mips64le, gomips: hardfloat, arch_name: mips64el-hardfloat }
-          # ---- PowerPC 系列（仅64位小端） ----
-          - { goos: linux, goarch: ppc64le, arch_name: powerpc64le }
           # ---- 其他 ----
           - { goos: linux, goarch: riscv64, arch_name: riscv64 }
           - { goos: linux, goarch: loong64, arch_name: loongarch64 }
