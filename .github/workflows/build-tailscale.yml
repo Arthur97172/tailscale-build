@@ -93,15 +93,10 @@ jobs:
         include:
           # ---- x86 系列 ----
           - { goos: linux, goarch: amd64, arch_name: x86_64 }
-          - { goos: linux, goarch: "386", arch_name: i686 }
           # ---- ARM 系列 ----
           - { goos: linux, goarch: arm64, arch_name: aarch64 }
           - { goos: linux, goarch: arm, goarm: "7", arch_name: armv7l }
-          - { goos: linux, goarch: arm, goarm: "6", arch_name: armv6l }
-          - { goos: linux, goarch: arm, goarm: "5", arch_name: armv5l }
           # ---- MIPS 系列 ----
-          - { goos: linux, goarch: mips, gomips: softfloat, arch_name: mips-softfloat }
-          - { goos: linux, goarch: mips, gomips: hardfloat, arch_name: mips-hardfloat }
           - { goos: linux, goarch: mipsle, gomips: softfloat, arch_name: mipsel-softfloat }
           - { goos: linux, goarch: mipsle, gomips: hardfloat, arch_name: mipsel-hardfloat }
           - { goos: linux, goarch: mips64, gomips: softfloat, arch_name: mips64-softfloat }
