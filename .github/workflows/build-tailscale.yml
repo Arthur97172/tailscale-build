@@ -214,8 +214,8 @@ jobs:
           {
             echo "## Tailscale v${{ needs.check-version.outputs.latest_version }} 全架构自动编译"
             echo ""
-            echo "- 上游版本: v${{ needs.check-version.outputs.latest_version }}"
-            echo "- 本仓库此前记录版本: v${{ needs.check-version.outputs.current_version }}"
+            #echo "- 上游版本: v${{ needs.check-version.outputs.latest_version }}"
+            #echo "- 本仓库此前记录版本: v${{ needs.check-version.outputs.current_version }}"
             echo "- 本次更新时间(UTC): $(date -u +'%Y-%m-%d %H:%M:%S')"
             echo "- UPX 压缩: ${{ needs.check-version.outputs.upx_enabled }}"
             echo ""
